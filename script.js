@@ -1,16 +1,26 @@
-let Menu;
+let num;
+let soma = 0
+let cont = 0 
+let media;
 
-do {
-    Menu= Number(prompt("Digite: [1] para: Adicionar produto; [2] para: Listar produtos; [3] para: Sair"));
-if 
-(Menu == "1") 
- {alert (`Produto inserido com sucesso!`);
+do { 
+    num = Number(prompt("Digite um número(Digite 0 para encerar):"))
+    while(isNaN(num)) {
+        alert("Digite números válidos")
+    }
+    soma += num;
+    if(num != 0) {
+    cont = cont + 1;
+    }
+} while(num != 0);
 
- }
-else if
-(Menu == "2")
- {alert (`Listando os Produtos: ...`);
+media = soma / cont;
+// o do while ele faz a condição 1 vez antes de confirir se é verdadeira ou falsa//
+if(num != 0) {
+    cont = cont + 1;
+    }
+ while(num != 0);
 
- }
-} while (Menu != "3");
-alert("Sistema Encerado!");
+media = soma / cont;
+
+alert(`O total de número digitados foi de ${cont}, a soma foi de ${soma} e a média foi de ${media}`)
