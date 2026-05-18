@@ -1,9 +1,11 @@
 let mensagem = " ";
-let soma = 0;
+let Tabuada 
+tabuada = Number(prompt("Digite o número da tabuada desejada"));
+let nun
 
 for(let i = 1; i <= 10; i++) {
-soma = soma + i;
-mensagem += (`${soma - 1} + ${i} = ${soma}; `)
+nun = tabuada * i;
+mensagem += (`${tabuada} x ${i} = ${nun};     `)
 }
 
-alert(mensagem);
+alert(mensagem)
