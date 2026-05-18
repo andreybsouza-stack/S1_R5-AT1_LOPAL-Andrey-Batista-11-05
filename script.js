@@ -1,11 +1,16 @@
-let mensagem = " ";
-let Tabuada 
-tabuada = Number(prompt("Digite o número da tabuada desejada"));
-let nun;
+let Menu;
 
-for(let i = 1; i <= 10; i++) {
-nun = tabuada * i;
-mensagem += (`${tabuada} x ${i} = ${nun};     `)
-}
+do {
+    Menu= Number(prompt("Digite: [1] para: Adicionar produto; [2] para: Listar produtos; [3] para: Sair"));
+if 
+(Menu == "1") 
+ {alert (`Produto inserido com sucesso!`);
 
-alert(mensagem)
+ }
+else if
+(Menu == "2")
+ {alert (`Listando os Produtos: ...`);
+
+ }
+} while (Menu != "3");
+alert("Sistema Encerado!");
